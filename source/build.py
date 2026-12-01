@@ -8,6 +8,7 @@ from content import (ACTIVITIES, CITY, EDUCATION, EMAIL, EXPERIENCE, INTERESTS, 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = json.loads((ROOT / "source/media.json").read_text())
 PDF = "assets/Mahad-Ali-Khan-CV.pdf"
+PORTFOLIO_PDF = "assets/Mahad-Ali-Khan-Architecture-Portfolio.pdf"
 ARROW = '<span class="arrow" aria-hidden="true">↗</span>'
 RIGHT = '<span aria-hidden="true">→</span>'
 DOWNLOAD = '<span aria-hidden="true">↓</span>'
@@ -83,10 +84,10 @@ def document(title, desc, main, prefix="", active="Work", cover="thesis-exterior
     <main id="main">{main}</main>{footer(prefix)}{viewer() if has_viewer else ""}</body></html>'''
 
 def portrait():
-    return ('<img class="portrait" src="assets/media/mahad-portrait-216.webp" '
-            'srcset="assets/media/mahad-portrait-216.webp 216w, assets/media/mahad-portrait-367.webp 367w" '
-            'sizes="(max-width: 720px) 94px, 124px" width="367" height="481" '
-            'alt="Portrait of Mahad Ali Khan" decoding="async">')
+    key = "mahad-portrait"
+    meta = MEDIA[key]
+    return (f'<img class="portrait" src="{src(key)}" width="{meta["width"]}" '
+            f'height="{meta["height"]}" alt="Portrait of {escape(NAME)}" decoding="async">')
 
 def introduction():
     field_tiles = []
@@ -170,6 +171,7 @@ def homepage():
         <div class="card-caption"><div class="card-type">{p["kind"]}</div><div class="card-title"><h3>{p["title"]}</h3>{ARROW}</div></div></a></article>''')
     filters="".join(f'<button type="button" class="filter" data-filter="{f}" aria-pressed="{str(f=="All").lower()}">{f}</button>' for f in ["All","Architecture","Interiors","Landscape","Technical"])
     gallery=f'''<section class="shell work-section" id="work" tabindex="-1"><div class="work-top"><h2>Selected work<span class="total" id="project-count">08</span></h2>
+    <a class="text-link book-download" href="{PORTFOLIO_PDF}" download>Download portfolio PDF {DOWNLOAD}</a>
     <div class="layout-controls" aria-label="Project layout"><button id="grid" aria-label="Grid view" aria-pressed="true"><i class="grid-icon"></i></button><button id="list" aria-label="List view" aria-pressed="false"><i class="list-icon"></i></button></div></div>
     <div class="filters" aria-label="Filter projects">{filters}</div><span class="sr-only" id="filter-status" role="status"></span>
     <div class="project-grid">{"".join(cards)}</div></section>'''

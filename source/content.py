@@ -28,7 +28,7 @@ PROJECTS = [
  dict(slug="montessori-school",title="Montessori School",category="Architecture",kind="Hand drawing",cover="school-axon",
       summary="Circular teaching spaces stack above a curved plinth. Hand-colored plans trace the rooms and connecting paths, while an isometric drawing shows how the volumes fit together.",
       focus="Learning spaces",images=[("school-axon","Hand-drawn isometric")],
-      sheets=[("school-plan3","Level 3 plan","Color separates rooms and circulation around the stair."),("school-plan4","Level 4 plan",""),("school-plan1","Floor plan study",""),("school-section1","Hand-drawn section A",""),("school-section2","Hand-drawn section B","")]),
+      sheets=[("school-plan3","Level 3 plan","Color separates rooms and circulation around the stair."),("school-plan4","Level 6 plan",""),("school-plan1","Floor plan study",""),("school-section1","Hand-drawn section A",""),("school-section2","Hand-drawn section B","")]),
  dict(slug="twin-towers",title="Twin Towers",category="Architecture",kind="High-rise study",cover="tower-day",
       summary="Two rounded towers meet at a lower podium. The drawing set follows the project from its parking layout through the service level to the rooftop.",
       focus="Tower and podium",images=[("tower-day","Twin towers at street level"),("tower-night","Towers after dark"),("tower-podium","Podium and approach")],

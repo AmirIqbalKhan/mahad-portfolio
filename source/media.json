@@ -691,13 +691,13 @@
     "page": 12
   },
   "mahad-portrait": {
-    "width": 367,
-    "height": 481,
+    "width": 296,
+    "height": 372,
     "sizes": [
-      216,
-      367
+      296
     ],
-    "source": "CV.jpg",
+    "source": "Image 2026-12-1 at 13.33.jpeg",
+    "crop": [359, 735, 655, 1107],
     "page": null
   },
   "tradescape-facade": {
