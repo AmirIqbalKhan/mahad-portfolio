@@ -182,75 +182,63 @@ figcaption{font-size:14px;margin-top:9px;color:var(--secondary);line-height:1.5}
 @media (prefers-reduced-motion: reduce) {
   .nav-ready #primary-nav, .nav-glyph::before, .nav-glyph::after { transition: none; }
 }
-/* The final sheet pairs contact information with the west elevation of TradeScape. */
+/* Contact and closing signature */
 .portfolio-footer {
-  --sheet-ink: #202825;
-  --sheet-rule: #afb6aa;
-  padding-bottom: clamp(16px, 2vw, 32px);
-  color: var(--sheet-ink);
+  --footer-paper: #f4f2e9;
+  --footer-muted: #b0b8ae;
+  --footer-accent: #e2bb93;
+  color: var(--footer-paper);
+  background: #181c1a;
 }
-.footer-sheet {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  border: 1px solid var(--sheet-ink);
-  background: #eeefe8;
-}
-.footer-contact { padding: clamp(23px, 3.25vw, 58px); }
-.footer-contact .eyebrow { color: #4c584f; }
-.footer-contact h2 {
-  margin: clamp(18px, 2.5vw, 40px) 0 6px;
-  font-size: clamp(38px, 4.15vw, 74px); line-height: .98;
-  font-weight: 520; letter-spacing: -.065em;
-}
-.footer-city { font-size: 14px; color: #4c584f; }
+.footer-contact { padding-block: clamp(33px, 4.8vw, 78px) clamp(32px, 4.8vw, 78px); }
+.footer-contact h2 { font-size: 11px; font-weight: 500; color: var(--footer-muted); }
+.footer-contact h2::before { content: ''; width: 24px; height: 2px; background: var(--footer-accent); }
 .footer-contact .email {
-  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; max-width: 100%;
-  margin-top: clamp(14px, 2vw, 30px); font-size: clamp(15px, 1.45vw, 24px);
-  letter-spacing: -.035em; text-decoration: underline; text-underline-offset: .23em;
-  text-decoration-thickness: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(12px, 3vw, 50px);
+  min-height: 44px;
+  margin-top: 20px;
+  font-size: clamp(35px, 6.45vw, 114px);
+  line-height: 1;
+  font-weight: 740;
+  letter-spacing: -.06em;
 }
-.footer-drawing {
-  display: grid; align-items: stretch; min-width: 0; padding: clamp(16px, 2vw, 32px);
-  background: var(--sheet-ink); color: #eff2e9;
+.footer-address { min-width: 0; overflow-wrap: anywhere; }
+.footer-domain { color: var(--footer-muted); }
+.footer-contact .arrow {
+  flex: none; display: grid; place-items: center;
+  width: clamp(42px, 4.2vw, 72px); aspect-ratio: 1;
+  border: 1px solid #7e887e; border-radius: 50%; color: var(--footer-paper);
+  font-size: clamp(21px, 2.2vw, 37px); letter-spacing: 0;
 }
-.footer-drawing figure {
-  display: grid; grid-template-rows: 1fr auto; align-items: center; gap: 12px;
+.footer-baseline, .footer-actions, .footer-signature, .footer-actions a { display: flex; align-items: center; }
+.footer-baseline {
+  justify-content: space-between; gap: 8px 22px; flex-wrap: wrap;
+  padding-block: 12px; border-top: 1px solid #4b534d;
 }
-.footer-drawing img {
-  margin-inline: auto; width: 100%; height: clamp(110px, 14vw, 215px); object-fit: contain;
-}
-.footer-drawing figcaption {
-  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
-  border-top: 1px solid #526057; padding-top: 9px; margin: 0; color: #d4dbd2;
-}
-.footer-drawing figcaption strong { font-size: 17px; font-weight: 530; letter-spacing: -.035em; color: #fff; }
-.footer-drawing figcaption span { display: inline-block; margin: 0; font: 10px/1.45 var(--mono); }
-.footer-drawing figcaption .arrow { margin-left: 5px; font-size: 15px; }
-.footer-tools { grid-column: 1/-1; display: flex; justify-content: space-between; border-top: 1px solid var(--sheet-ink); }
-.footer-tools a {
-  display: inline-flex; align-items: center; gap: 9px; padding: 8px clamp(16px, 2vw, 32px);
-  min-height: 48px; font-size: 14px; font-weight: 560; letter-spacing: -.02em;
-}
-.footer-tools a:first-child { border-right: 1px solid var(--sheet-rule); }
-.footer-tools a:last-child { border-left: 1px solid var(--sheet-rule); }
-.footer-tools small { font: 9px/1.4 var(--mono); color: #4c584f; }
-.footer-sheet a:focus-visible { outline-color: #af754c; outline-offset: -3px; }
-.footer-sheet .email:focus-visible { outline-offset: 2px; }
-.footer-sheet :is(.arrow,[aria-hidden="true"]) { transition: transform .2s ease; }
+.footer-signature { gap: 6px 18px; flex-wrap: wrap; }
+.footer-signature strong { font-size: 15px; font-weight: 620; letter-spacing: -.035em; }
+.footer-signature span { color: var(--footer-muted); font-size: 13px; }
+.footer-actions { gap: clamp(18px, 3vw, 40px); flex-wrap: wrap; }
+.footer-actions a { min-height: 44px; gap: 8px; font-size: 13px; font-weight: 580; }
 @media (hover: hover) {
-  .footer-tools a:hover { background: #dce2d8; }
-  .footer-tools a:first-child:hover > span { transform: translateY(2px); }
-  .footer-tools a:last-child:hover > span { transform: translateY(-2px); }
-  .footer-drawing:hover .arrow, .footer-contact .email:hover .arrow { transform: translate(2px, -2px); }
+  .footer-contact .email:hover .arrow { background: var(--footer-accent); border-color: var(--footer-accent); color: #181c1a; }
+  .footer-actions a:hover { text-decoration: underline; text-underline-offset: 4px; }
 }
-@media (max-width: 740px) {
-  .footer-sheet { grid-template-columns: minmax(0, 1fr); }
-  .footer-contact { padding: 22px 18px 14px; }
-  .footer-contact h2 { font-size: clamp(33px, 7.8vw, 48px); }
-  .footer-drawing img { height: clamp(92px, 24vw, 140px); }
-  .footer-drawing { padding: 14px 18px; }
-  .footer-tools a { padding-inline: 14px; font-size: 13px; }
+@media (prefers-reduced-motion: no-preference) {
+  .footer-contact .arrow { transition: color .18s, background-color .18s, border-color .18s, transform .2s ease; }
+  @media (hover: hover) { .footer-contact .email:hover .arrow { transform: translate(2px,-2px); } }
 }
+@media (max-width: 560px) {
+  .footer-contact .email { align-items: flex-end; font-size: clamp(36px, 11.5vw, 63px); }
+  .footer-domain { display: block; }
+  .footer-contact .arrow { margin-bottom: 3px; }
+  .footer-baseline { display: grid; padding-block: 15px 8px; }
+  .footer-actions { justify-content: space-between; }
+}
+.portfolio-footer a:focus-visible, .portfolio-footer:focus-visible { outline-color: var(--footer-accent); }
 /* Profile and project studies */
 .intro {
   background: var(--paper);

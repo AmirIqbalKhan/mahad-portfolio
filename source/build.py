@@ -45,16 +45,20 @@ def header(prefix, active):
     </div></header>'''
 
 def footer(prefix):
-    return f'''<footer id="contact" class="shell portfolio-footer" tabindex="-1" aria-labelledby="footer-name">
-      <div class="footer-sheet">
-        <div class="footer-contact"><p class="eyebrow">Contact</p><h2 id="footer-name">{NAME}</h2>
-          <p class="footer-city">{CITY}, Pakistan</p>
-          <a class="email" href="mailto:{EMAIL}">{EMAIL} {ARROW}</a></div>
-        <a class="footer-drawing" href="{prefix}work/tradescape.html" aria-label="Explore TradeScape, shown in west elevation">
-          <figure><img src="{prefix}assets/media/thesis-west-footer.webp" alt="" loading="lazy" decoding="async" width="1080" height="457">
-            <figcaption><strong>TradeScape</strong><span>West elevation {ARROW}</span></figcaption></figure></a>
-        <div class="footer-tools"><a href="{prefix}{PDF}" download>Download CV <small>PDF</small>{DOWNLOAD}</a>
-          <a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    local, domain = EMAIL.split("@", 1)
+    return f'''<footer id="contact" class="portfolio-footer" tabindex="-1" aria-labelledby="footer-title">
+      <div class="shell">
+        <div class="footer-contact">
+          <h2 id="footer-title" class="eyebrow">Contact</h2>
+          <a class="email" href="mailto:{EMAIL}" aria-label="Email {EMAIL}">
+            <span class="footer-address">{local}<wbr><span class="footer-domain">@{domain}</span></span>{ARROW}
+          </a>
+        </div>
+        <div class="footer-baseline">
+          <div class="footer-signature"><strong>{NAME}</strong><span>{CITY}, Pakistan</span></div>
+          <div class="footer-actions"><a href="{prefix}{PDF}" download>Download CV {DOWNLOAD}</a>
+            <a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+        </div>
       </div></footer>'''
 
 def viewer():
