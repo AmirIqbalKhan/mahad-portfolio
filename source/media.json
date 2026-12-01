@@ -1,0 +1,713 @@
+{
+  "thesis-exterior": {
+    "width": 1920,
+    "height": 1080,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "mini thesis pdf/1.png",
+    "page": null
+  },
+  "thesis-angle": {
+    "width": 1920,
+    "height": 1080,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "mini thesis pdf/2.png",
+    "page": null
+  },
+  "thesis-front": {
+    "width": 1920,
+    "height": 1080,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "mini thesis pdf/3.png",
+    "page": null
+  },
+  "thesis-atrium": {
+    "width": 1920,
+    "height": 1080,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "mini thesis pdf/4.png",
+    "page": null
+  },
+  "tower-day": {
+    "width": 1600,
+    "height": 914,
+    "sizes": [
+      640,
+      1080,
+      1600
+    ],
+    "source": "highrise pdf/WhatsApp Image 2026-10-22 at 2.17.09 AM.jpeg",
+    "page": null
+  },
+  "tower-night": {
+    "width": 1344,
+    "height": 768,
+    "sizes": [
+      640,
+      1080,
+      1344
+    ],
+    "source": "highrise pdf/WhatsApp Image 2026-10-22 at 2.17.12 AM.jpeg",
+    "page": null
+  },
+  "tower-podium": {
+    "width": 1328,
+    "height": 758,
+    "sizes": [
+      640,
+      1080,
+      1328
+    ],
+    "source": "highrise pdf/WhatsApp Image 2026-10-22 at 2.17.19 AM.jpeg",
+    "page": null
+  },
+  "interior-entry": {
+    "width": 3840,
+    "height": 2160,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "Interior/Enscape_2025-10-14-10-29-55_Enscape scene 1.jpg.jpeg",
+    "page": null
+  },
+  "interior-wide": {
+    "width": 3840,
+    "height": 2160,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "Interior/Enscape_2025-10-14-10-29-55_Enscape scene 11.jpg.jpeg",
+    "page": null
+  },
+  "interior-palette": {
+    "width": 3840,
+    "height": 2160,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "Interior/Enscape_2025-10-14-10-29-55_Enscape scene 6.jpg.jpeg",
+    "page": null
+  },
+  "interior-street": {
+    "width": 3840,
+    "height": 2160,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1920
+    ],
+    "source": "Interior/Enscape_2025-10-14-10-29-55_Enscape scene 3.jpg.jpeg",
+    "page": null
+  },
+  "garden-bridge": {
+    "width": 1672,
+    "height": 941,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1672
+    ],
+    "source": "Landscape jpgs/0a3b65ff-27b5-40b9-ac22-3e77756a9f16.png",
+    "page": null
+  },
+  "garden-aerial": {
+    "width": 1672,
+    "height": 941,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1672
+    ],
+    "source": "Landscape jpgs/17693be9-1135-452a-a661-e442f57d2d5d.png",
+    "page": null
+  },
+  "garden-water": {
+    "width": 1672,
+    "height": 941,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1672
+    ],
+    "source": "Landscape jpgs/6e2ec12f-3114-40ec-b234-a0e69237d448.png",
+    "page": null
+  },
+  "garden-walk": {
+    "width": 1672,
+    "height": 941,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1672
+    ],
+    "source": "Landscape jpgs/a16cadfb-1317-4ee1-8fca-123cc8617acd.png",
+    "page": null
+  },
+  "garden-plan": {
+    "width": 1672,
+    "height": 941,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1672
+    ],
+    "source": "Landscape jpgs/db467989-4e77-48a3-9d52-97662c05a339.png",
+    "page": null
+  },
+  "museum-view": {
+    "width": 1665,
+    "height": 945,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1665
+    ],
+    "source": "Museum/Majestic Gothic Cathedral at Golden Hour.png",
+    "page": null
+  },
+  "museum-front": {
+    "width": 1888,
+    "height": 833,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1888
+    ],
+    "source": "Museum/Grand Gothic Cathedral at Golden Hour (1).png",
+    "page": null
+  },
+  "museum-board": {
+    "width": 9000,
+    "height": 6300,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Museum/MASTERPLAN.png",
+    "page": null
+  },
+  "health-approach": {
+    "width": 1360,
+    "height": 768,
+    "sizes": [
+      640,
+      1080,
+      1360
+    ],
+    "source": "hosp pdf/1.jpg",
+    "page": null
+  },
+  "health-front": {
+    "width": 1376,
+    "height": 752,
+    "sizes": [
+      640,
+      1080,
+      1376
+    ],
+    "source": "hosp pdf/2.jpg",
+    "page": null
+  },
+  "health-court": {
+    "width": 1671,
+    "height": 941,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1671
+    ],
+    "source": "hosp pdf/Modern Terraced Courtyard Atrium.png",
+    "page": null
+  },
+  "school-axon": {
+    "width": 4032,
+    "height": 3024,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2048
+    ],
+    "source": "Montessori School/IMG-20241214-WA0036.jpg",
+    "page": null
+  },
+  "school-plan3": {
+    "width": 4032,
+    "height": 3024,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2048
+    ],
+    "source": "Montessori School/IMG-20241214-WA0030.jpg",
+    "page": null
+  },
+  "school-plan4": {
+    "width": 4032,
+    "height": 3024,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2048
+    ],
+    "source": "Montessori School/IMG-20241214-WA0031.jpg",
+    "page": null
+  },
+  "school-section1": {
+    "width": 4032,
+    "height": 3024,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2048
+    ],
+    "source": "Montessori School/IMG-20241214-WA0034.jpg",
+    "page": null
+  },
+  "school-section2": {
+    "width": 4032,
+    "height": 3024,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2048
+    ],
+    "source": "Montessori School/IMG-20241214-WA0035.jpg",
+    "page": null
+  },
+  "school-plan1": {
+    "width": 4032,
+    "height": 3024,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2048
+    ],
+    "source": "Montessori School/IMG-20241214-WA0032.jpg",
+    "page": null
+  },
+  "thesis-ground": {
+    "width": 3150,
+    "height": 2399,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/GF.pdf",
+    "page": 1
+  },
+  "thesis-section": {
+    "width": 3400,
+    "height": 1073,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/SEC 1.pdf",
+    "page": 1
+  },
+  "thesis-section2": {
+    "width": 3335,
+    "height": 1260,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/SEC 2.pdf",
+    "page": 1
+  },
+  "thesis-first": {
+    "width": 2760,
+    "height": 2256,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2760
+    ],
+    "source": "mini thesis pdf/FF.pdf",
+    "page": 1
+  },
+  "thesis-second": {
+    "width": 3020,
+    "height": 2214,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/2F.pdf",
+    "page": 1
+  },
+  "thesis-third": {
+    "width": 3230,
+    "height": 2278,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/3F.pdf",
+    "page": 1
+  },
+  "thesis-fourth": {
+    "width": 3219,
+    "height": 2280,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/4F.pdf",
+    "page": 1
+  },
+  "thesis-south": {
+    "width": 3400,
+    "height": 1036,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/SOUTH.pdf",
+    "page": 1
+  },
+  "thesis-west": {
+    "width": 3263,
+    "height": 1380,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "mini thesis pdf/WEST.pdf",
+    "page": 1
+  },
+  "tower-floor": {
+    "width": 2142,
+    "height": 762,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2142
+    ],
+    "source": "highrise pdf/P1.pdf",
+    "page": 1
+  },
+  "tower-parking": {
+    "width": 3222,
+    "height": 1048,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "highrise pdf/PARKING.pdf",
+    "page": 1
+  },
+  "tower-service": {
+    "width": 1675,
+    "height": 732,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1675
+    ],
+    "source": "highrise pdf/SERVICE FLOOR.pdf",
+    "page": 1
+  },
+  "tower-roof": {
+    "width": 1992,
+    "height": 752,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      1992
+    ],
+    "source": "highrise pdf/ROOF TOP-Model.pdf",
+    "page": 1
+  },
+  "tower-master": {
+    "width": 3247,
+    "height": 1250,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "highrise pdf/mp.pdf",
+    "page": 1
+  },
+  "health-ground": {
+    "width": 3050,
+    "height": 1523,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "hosp pdf/GF.pdf",
+    "page": 1
+  },
+  "health-first": {
+    "width": 2941,
+    "height": 1427,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      2941
+    ],
+    "source": "hosp pdf/FF.pdf",
+    "page": 1
+  },
+  "health-section": {
+    "width": 3400,
+    "height": 1363,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "hosp pdf/sec 2.pdf",
+    "page": 1
+  },
+  "health-elevation": {
+    "width": 3090,
+    "height": 786,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "hosp pdf/ele2.pdf",
+    "page": 1
+  },
+  "revit-1": {
+    "width": 3308,
+    "height": 2427,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 1
+  },
+  "revit-2": {
+    "width": 3360,
+    "height": 2429,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 2
+  },
+  "revit-3": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 3
+  },
+  "revit-4": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 4
+  },
+  "revit-5": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 5
+  },
+  "revit-6": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 6
+  },
+  "revit-7": {
+    "width": 3359,
+    "height": 2429,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 7
+  },
+  "revit-8": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 8
+  },
+  "revit-9": {
+    "width": 3359,
+    "height": 2429,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 9
+  },
+  "revit-10": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 10
+  },
+  "revit-11": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 11
+  },
+  "revit-12": {
+    "width": 3308,
+    "height": 2425,
+    "sizes": [
+      640,
+      1080,
+      1600,
+      3000
+    ],
+    "source": "Revit/14. MAHAD ALI KHAN.pdf",
+    "page": 12
+  },
+  "mahad-portrait": {
+    "width": 367,
+    "height": 481,
+    "sizes": [
+      216,
+      367
+    ],
+    "source": "CV.jpg",
+    "page": null
+  },
+  "tradescape-facade": {
+    "width": 930,
+    "height": 595,
+    "sizes": [
+      600,
+      930
+    ],
+    "source": "mini thesis pdf/1.png",
+    "page": null
+  }
+}
